@@ -3,7 +3,7 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 1.Downoad and Install Docker desktop and sign up with google account. 
 
 2.Install necessary packages then i have attached the screenshot of the container page.
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/3c817ccf-cac4-489d-843d-d46d639287ce)
 
 3.installing vs code and python packages.
 
@@ -40,17 +40,41 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 
 ![Screenshot 2024-08-12 122723](https://github.com/user-attachments/assets/ce95171c-afd7-4dcc-9c18-8b5e0b3d86de)
 
-12. command - docker rmi docker/welcome-to-docker
+12. command - # docker rmi docker/welcome-to-docker
 
 ![image](https://github.com/user-attachments/assets/d9f9cb24-734e-4769-bbf7-2a60bacbe6cd)
 
-13. command - docker ps
+13. command - # docker ps
 
 ![image](https://github.com/user-attachments/assets/76bb1a59-2a23-4c0c-8375-d5e00cada588)
 
-14. command - docker ps -a
+14. command - # docker ps -a
 
 ![image](https://github.com/user-attachments/assets/3a07f3bf-5f7a-41f1-8138-e1bd4e4914c2)
+
+15. commmand - # docker run -itd nginx
+
+![image](https://github.com/user-attachments/assets/2bda747a-65df-4c31-aaa7-9e3a2dc0942d)
+
+16. command - # docker pull nginx
+
+![image](https://github.com/user-attachments/assets/7294ea96-01ad-4d97-af1c-7760c61fdfb2)
+
+17. command - # docker run -itd nginx
+
+![image](https://github.com/user-attachments/assets/aa2b760a-82a5-4515-9e05-295b1b4e0294)
+
+18. command - # docker stop
+
+![image](https://github.com/user-attachments/assets/22f222eb-a40e-41c7-9c75-478e75ed7bbb)
+
+19. command - # docker restart
+
+![image](https://github.com/user-attachments/assets/d1f7c002-0cd5-4e59-959b-e4b29d46d030)
+
+20. command - docker
+
+
 
 
 
