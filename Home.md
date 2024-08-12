@@ -10,10 +10,12 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 4.checking and executing command - # docker version.
 
 ![image](https://github.com/user-attachments/assets/94fe54b6-beb2-4bf8-a0b3-c5d20c50415e)
+
 5.Checking docker info command -#  docker info.
 
 ![image](https://github.com/user-attachments/assets/492f8669-5f4b-426f-ba13-0c036eace658)
 ![image](https://github.com/user-attachments/assets/379ce5c5-5bd7-4514-9f77-893d93600969)
+
 6.run the command # docker --help.
 
 ![image](https://github.com/user-attachments/assets/8b9b394b-21b3-458e-a48d-a0719d4a50c3)
@@ -21,24 +23,31 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 7.using command prompt login the dockerhub command - # docker login.
 
 ![image](https://github.com/user-attachments/assets/f0fcb396-e193-468d-932f-d6569918338b)
+
 8.logout from dockerhub using command prompt command - # docker logout.
 
 ![image](https://github.com/user-attachments/assets/8befe8e0-df06-4606-ba4a-866ee3184e84)
+
 9. command - # docker search nginx.
 
 ![image](https://github.com/user-attachments/assets/c7b1aa27-c555-4e47-9ff2-df64e7e5a3ab)
+
 10. command - # docker pull nginx
 
 ![image](https://github.com/user-attachments/assets/87c51357-2585-455f-8ced-82f35cf68ede)
+
 11. command - # docker images
 
 ![Screenshot 2024-08-12 122723](https://github.com/user-attachments/assets/ce95171c-afd7-4dcc-9c18-8b5e0b3d86de)
+
 12. command - docker rmi docker/welcome-to-docker
 
 ![image](https://github.com/user-attachments/assets/d9f9cb24-734e-4769-bbf7-2a60bacbe6cd)
+
 13. command - docker ps
 
 ![image](https://github.com/user-attachments/assets/76bb1a59-2a23-4c0c-8375-d5e00cada588)
+
 14. command - docker ps a
 
 ![image](https://github.com/user-attachments/assets/3a07f3bf-5f7a-41f1-8138-e1bd4e4914c2)
