@@ -3,8 +3,8 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 1.Downoad and Install Docker desktop and sign up with google account. 
 
 2.Install necessary packages then i have attached the screenshot of the container page.
+![Uploading image.png…]()
 
-![image](https://github.com/user-attachments/assets/c202d066-5ed5-4085-9b9e-d9dcce7ab7b7)
 3.installing vs code and python packages.
 
 4.checking and executing command - # docker version.
@@ -48,7 +48,7 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/76bb1a59-2a23-4c0c-8375-d5e00cada588)
 
-14. command - docker ps a
+14. command - docker ps -a
 
 ![image](https://github.com/user-attachments/assets/3a07f3bf-5f7a-41f1-8138-e1bd4e4914c2)
 
