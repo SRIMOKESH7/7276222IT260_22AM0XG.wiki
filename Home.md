@@ -118,6 +118,9 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/24a13e49-a1f9-41cd-bd79-a0a667b1088b)
 
+![image](https://github.com/user-attachments/assets/076692f1-b7af-46c5-a92b-6ffaa9f9c45b)
+
+
 # successfully ported  
 commands -# docker pull ashwinnn/flask-check and to run - # docker run -itd -p 8080:5000 ashwinnn/flask-check 
 
@@ -125,7 +128,6 @@ commands -# docker pull ashwinnn/flask-check and to run - # docker run -itd -p 8
 
 ![image](https://github.com/user-attachments/assets/0ef18bf8-ceb3-4cb0-aba3-210d0049dd12)
 
-![image](https://github.com/user-attachments/assets/aa112746-65f0-4607-9cc7-68cd3612a8a5)
 
 
 
