@@ -89,11 +89,22 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 
 
 24. command - # docker load -i nginx.tar
+
 ![image](https://github.com/user-attachments/assets/8f81ce3d-f992-431b-bc8c-a946e1e2bc5d)
 
 25. command - # exit
 
 ![image](https://github.com/user-attachments/assets/057c4369-3b82-43dc-bc26-d4aeda7f2d11)
+
+26. command - docker rename hardcore_volhard docker_img
+
+![image](https://github.com/user-attachments/assets/e1a6ee46-974a-489f-90f3-0d64e39b58b3)
+
+27. command - docker history nginx
+
+![image](https://github.com/user-attachments/assets/a0ccaeca-66db-4ddc-9bc4-826cfc984e91)
+
+
 
 
 
