@@ -104,6 +104,19 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/a0ccaeca-66db-4ddc-9bc4-826cfc984e91)
 
+## program to print hello world using express.js
+
+![image](https://github.com/user-attachments/assets/46b70245-e29b-4eee-bde5-0385a7cc668f)
+
+![image](https://github.com/user-attachments/assets/d6d6cf8f-5a74-4429-8ff3-f93f6868669a)
+
+# program to print name and roll number using node.js in dockerfile
+
+![image](https://github.com/user-attachments/assets/7e66a237-30c8-41ef-8435-b471e3bf071e)
+
+
+
+
 
 
 
