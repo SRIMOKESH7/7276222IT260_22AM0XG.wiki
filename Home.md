@@ -128,6 +128,41 @@ commands -# docker pull ashwinnn/flask-check and to run - # docker run -itd -p 8
 
 ![image](https://github.com/user-attachments/assets/0ef18bf8-ceb3-4cb0-aba3-210d0049dd12)
 
+# command - docker compose version
+
+![image](https://github.com/user-attachments/assets/5caa32e2-e7cb-423f-8352-04e3a26bf3f6)
+
+# command - docker compose ps
+
+![image](https://github.com/user-attachments/assets/425f61ac-db89-4790-b1d6-cb616c34d747)
+
+# command - docker compose up
+
+![image](https://github.com/user-attachments/assets/9b2f364d-71fe-49fd-9a0d-bc2d259838df)
+
+# command - docker compose down
+
+![image](https://github.com/user-attachments/assets/627230fc-0227-41a5-840d-31bfbeaeaa14)
+
+# command - docker compose up -d
+
+![image](https://github.com/user-attachments/assets/d66440b5-d143-49ee-8bd8-ee8da85cb179)
+
+# command - docker compose stop
+![image](https://github.com/user-attachments/assets/b900b730-f198-4005-bd53-1335da3dfe90)
+
+# command - docker compose restart
+![image](https://github.com/user-attachments/assets/c9cd85d0-9d9a-458e-abb9-8dab90576c26)
+
+
+
+
+
+
+
+
+ 
+
 
 
 
