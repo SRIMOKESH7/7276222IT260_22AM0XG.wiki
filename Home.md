@@ -72,7 +72,28 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/d1f7c002-0cd5-4e59-959b-e4b29d46d030)
 
-20. command - docker
+20. command - # docker inspect nginx
+![image](https://github.com/user-attachments/assets/cfa782c8-309a-452d-88c8-29eaef49dc2e)
+![image](https://github.com/user-attachments/assets/224cbc77-4e28-4590-9205-47f94a38c334)
+
+21. command - # docker run -idt nginx
+
+![image](https://github.com/user-attachments/assets/03f980d2-f901-4c26-906b-2f2cf9ce36ed)
+
+22. command - # docker exec -it dda7da8778ca /bin/bash
+
+![image](https://github.com/user-attachments/assets/4dd2d62e-57a3-4fb1-93ee-c03dd32ed272)
+
+23. command - # docker save -o nginx.tar nginx
+![image](https://github.com/user-attachments/assets/51b818da-26da-41c7-b171-a7219880611a)
+
+
+24. command - # docker load -i nginx.tar
+![image](https://github.com/user-attachments/assets/8f81ce3d-f992-431b-bc8c-a946e1e2bc5d)
+
+25. command - # exit
+
+![image](https://github.com/user-attachments/assets/057c4369-3b82-43dc-bc26-d4aeda7f2d11)
 
 
 
