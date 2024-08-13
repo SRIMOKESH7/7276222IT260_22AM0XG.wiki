@@ -3,7 +3,6 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 1.Downoad and Install Docker desktop and sign up with google account. 
 
 2.Install necessary packages then i have attached the screenshot of the container page.
-![image](https://github.com/user-attachments/assets/3c817ccf-cac4-489d-843d-d46d639287ce)
 
 ![image](https://github.com/user-attachments/assets/49d3d80e-cf9a-4011-a3a6-5a1ca18c3614)
 
