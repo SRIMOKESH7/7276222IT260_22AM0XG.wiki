@@ -117,6 +117,9 @@ Welcome to the 7276222IT260_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/7e66a237-30c8-41ef-8435-b471e3bf071e)
 
+![image](https://github.com/user-attachments/assets/24a13e49-a1f9-41cd-bd79-a0a667b1088b)
+
+
 
 
 
