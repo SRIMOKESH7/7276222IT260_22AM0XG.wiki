@@ -154,6 +154,12 @@ commands -# docker pull ashwinnn/flask-check and to run - # docker run -itd -p 8
 # command - docker compose restart
 ![image](https://github.com/user-attachments/assets/c9cd85d0-9d9a-458e-abb9-8dab90576c26)
 
+![image](https://github.com/user-attachments/assets/3be15f06-e8ba-46a3-a123-9130ad757103)
+
+![image](https://github.com/user-attachments/assets/803b0ff5-6712-4e1d-bf40-f42a936dcdea)
+
+![image](https://github.com/user-attachments/assets/77902221-1513-4b67-b82d-444570e0d66b)
+
 
 
 
