@@ -153,6 +153,7 @@ commands -# docker pull ashwinnn/flask-check and to run - # docker run -itd -p 8
 
 # command - docker compose restart
 ![image](https://github.com/user-attachments/assets/c9cd85d0-9d9a-458e-abb9-8dab90576c26)
+Create a ml program 
 
 
 
